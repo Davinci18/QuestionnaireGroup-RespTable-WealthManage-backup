@@ -1,0 +1,8 @@
+C:\Program Files (x86)\Sage\CRM\CRM\CustomDotNet\QuestionnaireGroup.dll
+C:\Program Files (x86)\Sage\CRM\CRM\CustomDotNet\QuestionnaireGroup.pdb
+C:\Users\Administrator\source\repos\New practice\QuestionnaireGroup\QuestionnaireGroup\obj\Debug\QuestionnaireGroup.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\New practice\QuestionnaireGroup\QuestionnaireGroup\obj\Debug\QuestionnaireGroup.Properties.Resources.resources
+C:\Users\Administrator\source\repos\New practice\QuestionnaireGroup\QuestionnaireGroup\obj\Debug\QuestionnaireGroup.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\New practice\QuestionnaireGroup\QuestionnaireGroup\obj\Debug\QuestionnaireGroup.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\New practice\QuestionnaireGroup\QuestionnaireGroup\obj\Debug\QuestionnaireGroup.dll
+C:\Users\Administrator\source\repos\New practice\QuestionnaireGroup\QuestionnaireGroup\obj\Debug\QuestionnaireGroup.pdb

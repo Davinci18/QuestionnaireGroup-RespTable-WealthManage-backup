@@ -1,0 +1,8 @@
+C:\Program Files (x86)\Sage\CRM\CRM\CustomDotNet\Wealth_Management.dll
+C:\Program Files (x86)\Sage\CRM\CRM\CustomDotNet\Wealth_Management.pdb
+C:\Users\Administrator\source\repos\New practice\Wealth_Management\Wealth_Management\obj\Debug\Wealth_Management.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\New practice\Wealth_Management\Wealth_Management\obj\Debug\Wealth_Management.Properties.Resources.resources
+C:\Users\Administrator\source\repos\New practice\Wealth_Management\Wealth_Management\obj\Debug\Wealth_Management.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\New practice\Wealth_Management\Wealth_Management\obj\Debug\Wealth_Management.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\New practice\Wealth_Management\Wealth_Management\obj\Debug\Wealth_Management.dll
+C:\Users\Administrator\source\repos\New practice\Wealth_Management\Wealth_Management\obj\Debug\Wealth_Management.pdb

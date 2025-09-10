@@ -1,0 +1,8 @@
+C:\Program Files (x86)\Sage\CRM\CRM\CustomDotNet\ResponseTable.dll
+C:\Program Files (x86)\Sage\CRM\CRM\CustomDotNet\ResponseTable.pdb
+C:\Users\Administrator\source\repos\New practice\ResponseTable\ResponseTable\obj\Debug\ResponseTable.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\New practice\ResponseTable\ResponseTable\obj\Debug\ResponseTable.Properties.Resources.resources
+C:\Users\Administrator\source\repos\New practice\ResponseTable\ResponseTable\obj\Debug\ResponseTable.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\New practice\ResponseTable\ResponseTable\obj\Debug\ResponseTable.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\New practice\ResponseTable\ResponseTable\obj\Debug\ResponseTable.dll
+C:\Users\Administrator\source\repos\New practice\ResponseTable\ResponseTable\obj\Debug\ResponseTable.pdb
